@@ -86,16 +86,6 @@ Use absolute URLs: relative paths do not always resolve on the organization page
 </table>
 -->
 
-## Learn more
-
-- **Book:** L. Lindemann and D. V. Dimarogonas, *Formal Methods for Multi-Agent Feedback Control Systems*, MIT Press.
-- **Talk:** [CDC 2025 plenary lecture](https://youtu.be/5C3GSgVmxdo?t=685) by Dimos Dimarogonas.
-- **Publications:** the [full list](https://people.kth.se/~dimos/publication.html) is on the group website.
-
-## Funding
-
-Our research has been supported by, among others, the European Research Council (ERC Starting Grant BUCOPHSYS and ERC Consolidator Grant [LEAFHOUND](http://leafhound.eu/)) and the Knut and Alice Wallenberg Foundation (Wallenberg Academy Fellowship).
-
 ## Contact
 
 Interested in our work or in joining the group? See the [group website](https://people.kth.se/~dimos/) or write to [dimos@kth.se](mailto:dimos@kth.se).
