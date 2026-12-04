@@ -16,6 +16,7 @@ PI: [Prof. Dimos V. Dimarogonas](https://people.kth.se/~dimos/)
 [![Website](https://img.shields.io/badge/Website-people.kth.se/~dimos-555555?style=flat-square&logo=googlechrome&logoColor=white)](https://people.kth.se/~dimos/)
 [![Publications](https://img.shields.io/badge/Publications-list-555555?style=flat-square&logo=googlescholar&logoColor=white)](https://people.kth.se/~dimos/publication.html)
 [![Projects](https://img.shields.io/badge/Projects-overview-555555?style=flat-square)](https://people.kth.se/~dimos/project.html)
+[![YouTube](https://img.shields.io/badge/YouTube-Watch_our_videos-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCHhdi5wft8ujoIq7xmEV3xQ)
 
 </div>
 
@@ -61,6 +62,47 @@ The software behind our experiments with ground robots, manipulators, aerial veh
 - **Underwater:** [`bluerov2_control`](https://github.com/KTH-DHSG/bluerov2_control) · [`BlueROV-ROS-Modules`](https://github.com/KTH-DHSG/BlueROV-ROS-Modules) · [`BlueROV-Setup`](https://github.com/KTH-DHSG/BlueROV-Setup)
 - **Ground and manipulation:** [`sml_nexus`](https://github.com/KTH-DHSG/sml_nexus) · [`ltl_automaton_turtlebot`](https://github.com/KTH-DHSG/ltl_automaton_turtlebot) · [`ltl_automaton_6dof_hebi_arm`](https://github.com/KTH-DHSG/ltl_automaton_6dof_hebi_arm)
 - **Motion capture:** [`motion_capture_system_r2`](https://github.com/KTH-DHSG/motion_capture_system_r2) (ROS 2) · [`motion_capture_system`](https://github.com/KTH-DHSG/motion_capture_system) · [`motion_capture_simulator`](https://github.com/KTH-DHSG/motion_capture_simulator)
+
+## Videos
+
+Experiments and simulations from our recent papers. Click a thumbnail to watch, or browse everything on our [YouTube channel](https://www.youtube.com/channel/UCHhdi5wft8ujoIq7xmEV3xQ).
+
+<table>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=n3sPo5NFHVQ"><img src="https://img.youtube.com/vi/n3sPo5NFHVQ/mqdefault.jpg" width="100%" alt="Vision-based Underwater Formation Control With Input Saturations via Barrier Lyapunov Functions"/></a><br/>
+      <sub><a href="https://www.youtube.com/watch?v=n3sPo5NFHVQ">Vision-based Underwater Formation Control With Input Saturations via Barrier Lyapunov Functions</a></sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=Hw5_Zn0FGao"><img src="https://img.youtube.com/vi/Hw5_Zn0FGao/mqdefault.jpg" width="100%" alt="Safe Formation Control of Open Multi-Robot Systems with Connectivity-Preserving Reconfiguration"/></a><br/>
+      <sub><a href="https://www.youtube.com/watch?v=Hw5_Zn0FGao">Safe Formation Control of Open Multi-Robot Systems with Connectivity-Preserving Reconfiguration</a></sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=91igQ92yEVk"><img src="https://img.youtube.com/vi/91igQ92yEVk/mqdefault.jpg" width="100%" alt="Demonstration of Space Robot Teleoperation over a Lossy and Delayed Network using ATMOS"/></a><br/>
+      <sub><a href="https://www.youtube.com/watch?v=91igQ92yEVk">Demonstration of Space Robot Teleoperation over a Lossy and Delayed Network using ATMOS</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=LopFVNe-SU0"><img src="https://img.youtube.com/vi/LopFVNe-SU0/mqdefault.jpg" width="100%" alt="Predictive Synthesis of Control Barrier Functions and its Application to Time-Varying Constraints"/></a><br/>
+      <sub><a href="https://www.youtube.com/watch?v=LopFVNe-SU0">Predictive Synthesis of Control Barrier Functions and its Application to Time-Varying Constraints</a></sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=1f_e7tTwWNI"><img src="https://img.youtube.com/vi/1f_e7tTwWNI/mqdefault.jpg" width="100%" alt="Decoupled Design of Time-Varying Control Barrier Functions via Equivariances"/></a><br/>
+      <sub><a href="https://www.youtube.com/watch?v=1f_e7tTwWNI">Decoupled Design of Time-Varying Control Barrier Functions via Equivariances</a></sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://www.youtube.com/watch?v=nS6SIh3PU3U"><img src="https://img.youtube.com/vi/nS6SIh3PU3U/mqdefault.jpg" width="100%" alt="A Redistribution Mechanism for STL Tasks in Multi-Agent Systems Under Time-Varying Communication"/></a><br/>
+      <sub><a href="https://www.youtube.com/watch?v=nS6SIh3PU3U">A Redistribution Mechanism for STL Tasks in Multi-Agent Systems Under Time-Varying Communication</a></sub>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+[![More videos on YouTube](https://img.shields.io/badge/More_videos_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCHhdi5wft8ujoIq7xmEV3xQ)
+
+</div>
 
 <!--
 ## Gallery
